@@ -1,0 +1,146 @@
+{
+  "method": "local simulated Conversation Relay calls over real WebSocket to the real server; latency = prompt sent to final text token received, perf_counter",
+  "checks": [
+    {
+      "check": "twiml_connect_conversation_relay",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "twiml_welcome_greeting",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "health_endpoint",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "twilio_signature_check",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "greeting_names_mega_girl",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "name_saved",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "fact_remembered_private",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "task_saved",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "interrupt_then_turn",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "dtmf_recall",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "seed_proof_spoken",
+      "ok": true,
+      "detail": "Here's my proof. I remember in seed form: 10 memories in 10 seed pieces, each piece 524288 bytes at a computed g address. Your memory stands at g/3/0/0, whole pin 4aa4c5960521. I just checked every pi"
+    },
+    {
+      "check": "goodbye_ends_session",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "welcome_back_recognizes_caller",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "recall_across_calls",
+      "ok": true,
+      "detail": "Here's what I remember about you: my favorite project is the Infinite Hard Drive \u2014 you told me on 2026-12-21, pin verified."
+    },
+    {
+      "check": "task_recalled_across_calls",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "new_caller_not_welcomed_back",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "private_memory_not_shared",
+      "ok": true,
+      "detail": "I don't have anything saved for you yet. Tell me your name, or say 'remember that' and give me something worth keeping."
+    },
+    {
+      "check": "seed_memory_persists_on_disk",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "all_seed_pins_verify",
+      "ok": true,
+      "detail": "15 memories, 15 pieces"
+    },
+    {
+      "check": "raw_phone_number_never_stored",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "passed": 20,
+  "total": 20,
+  "turns_measured": 12,
+  "latency_ms": {
+    "min": 0.296,
+    "median": 1.149,
+    "mean": 1.187,
+    "max": 2.805,
+    "all": [
+      0.296,
+      0.403,
+      0.591,
+      0.965,
+      1.077,
+      1.093,
+      1.205,
+      1.363,
+      1.395,
+      1.513,
+      1.536,
+      2.805
+    ]
+  },
+  "harness_elapsed_s": 0.556,
+  "cortex_stats": {
+    "memories": 15,
+    "promoted": 0,
+    "total_uses": 28,
+    "pieces": 15,
+    "bytes": 1327,
+    "words": 240,
+    "tokens_estimate": 319,
+    "tokens_method": "words * 1.33 approx",
+    "piece_size": 524288
+  },
+  "verify_all": {
+    "memories": 15,
+    "pieces_checked": 15,
+    "ok": true,
+    "failures": []
+  }
+}
