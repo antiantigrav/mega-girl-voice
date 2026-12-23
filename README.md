@@ -131,3 +131,17 @@ the caller-memory layer were built new for this hackathon after December 1,
 earlier work, reused as the memory layer under her; the voice character,
 call handling, privacy keying, decision traces, and task work on top of it
 are the new build.
+
+
+## Agensi
+
+Digital Ink — Terrell Sessions, exclusive rights.
+
+6 skills, $9.99 one-time:
+
+- [Mega Girl — The Voice Agent Who Remembers You](https://www.agensi.io/skills/mega-girl-the-voice-agent-who-remembers-you)
+- [Cortex Seed Memory](https://www.agensi.io/skills/cortex-seed-memory)
+- [Infinite Hard Drive](https://www.agensi.io/skills/infinite-hard-drive)
+- [Cortex Team Memory for Jira, Confluence, and Rovo](https://www.agensi.io/skills/cortex-team-memory-for-jira-confluence-and-rovo)
+- [Cortex Draft Coach](https://www.agensi.io/skills/cortex-draft-coach)
+- [Ink Aria Spark Agents](https://www.agensi.io/skills/ink-aria-spark-agents)
